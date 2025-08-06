@@ -1,0 +1,177 @@
+{
+    "asset": {
+        "version": "2.0",
+        "generator": "Open Asset Import Library (assimp v5.2.cf7d3637)"
+    },
+    "extensionsUsed": [
+        "KHR_materials_volume",
+        "FB_ngon_encoding"
+    ],
+    "accessors": [
+        {
+            "bufferView": 0,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 732612,
+            "type": "VEC3",
+            "max": [
+                84.27725982666016,
+                22.5,
+                -11.235262870788575
+            ],
+            "min": [
+                9.152111053466797,
+                -27.0,
+                -125.39550018310547
+            ]
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 0,
+            "componentType": 5125,
+            "count": 732612,
+            "type": "SCALAR",
+            "max": [
+                732611
+            ],
+            "min": [
+                0
+            ]
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 355947,
+            "type": "VEC3",
+            "max": [
+                223.0,
+                32.495689392089847,
+                8.588135642639827e-7
+            ],
+            "min": [
+                -0.00000347882473761274,
+                -32.499629974365237,
+                -115.2425765991211
+            ]
+        },
+        {
+            "bufferView": 3,
+            "byteOffset": 0,
+            "componentType": 5125,
+            "count": 355947,
+            "type": "SCALAR",
+            "max": [
+                355946
+            ],
+            "min": [
+                0
+            ]
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 17416944,
+            "uri": "result.bin"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 8791344,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 8791344,
+            "byteLength": 2930448,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 11721792,
+            "byteLength": 4271364,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 15993156,
+            "byteLength": 1423788,
+            "target": 34963
+        }
+    ],
+    "materials": [
+        {
+            "name": "x1",
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.8500000238418579,
+                    0.8500000238418579,
+                    0.8500000238418579,
+                    1.0
+                ],
+                "metallicFactor": 0.0
+            },
+            "doubleSided": true
+        },
+        {
+            "name": "material"
+        }
+    ],
+    "meshes": [
+        {
+            "name": "Mesh0",
+            "primitives": [
+                {
+                    "mode": 4,
+                    "material": 0,
+                    "indices": 1,
+                    "attributes": {
+                        "POSITION": 0
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Mesh0",
+            "primitives": [
+                {
+                    "mode": 4,
+                    "material": 0,
+                    "indices": 3,
+                    "attributes": {
+                        "POSITION": 2
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "Node0",
+            "children": [
+                1
+            ]
+        },
+        {
+            "name": "Node1",
+            "children": [
+                2
+            ],
+            "mesh": 1
+        },
+        {
+            "name": "Node2",
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}
